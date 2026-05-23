@@ -5,7 +5,7 @@ const port = Number(process.env.PORT || 4000);
 const httpServer = http.createServer();
 const io = new Server(httpServer, {
   cors: {
-    origin: process.env.CLIENT_ORIGIN || "http://localhost:3002",
+    origin: process.env.CLIENT_ORIGIN || "http://localhost:3000",
     methods: ["GET", "POST"]
   }
 });

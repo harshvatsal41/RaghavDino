@@ -4,7 +4,7 @@ A pure JavaScript, Next.js App Router remake and evolution of the Chrome Dinosau
 
 ## Stack
 
-- Node.js `22.0.2`
+- Node.js `22`
 - Next.js App Router, React 19, JavaScript ES modules only
 - Tailwind CSS, Framer Motion, lucide-react
 - HTML5 Canvas game renderer
@@ -22,7 +22,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3002`.
+Open `http://localhost:3000`.
 
 For multiplayer ghost racing:
 
@@ -88,14 +88,6 @@ npm test
 ```
 
 Current tests cover collision math and save/progression reward application. Add tests around physics states, spawn pacing, boss phases, and multiplayer serialization as those areas expand.
-
-## Docker
-
-```bash
-docker compose up --build
-```
-
-The compose file starts the web app on `3002` and the multiplayer server on `4000`.
 
 ## Deployment
 
