@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080a0f;
+  --foreground: #f6fbff;
+  --panel: rgba(15, 20, 31, 0.78);
+  --line: rgba(255, 255, 255, 0.12);
+  --acid: #b7ff4a;
+  --cyan: #39e7ff;
+  --ember: #ff5d38;
+  --gold: #ffd166;
+  --magenta: #ff4fd8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-geist-sans), Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+canvas {
+  image-rendering: auto;
+  touch-action: none;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.045));
+  border: 1px solid var(--line);
+  backdrop-filter: blur(18px);
+}
+
+.arcade-grid {
+  background:
+    linear-gradient(rgba(57, 231, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(57, 231, 255, 0.08) 1px, transparent 1px);
+  background-size: 46px 46px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
